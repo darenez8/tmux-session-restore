@@ -1,0 +1,1 @@
+Restores tmux sessions listed in a file path argument and prints compact JSON. Adjacent duplicate session names are removed.
