@@ -1,0 +1,7 @@
+# tmux-session-restore (darenez8) local ignores
+.env
+data/
+*.bak
+.idea/
+.env.*.local
+Thumbs.db
